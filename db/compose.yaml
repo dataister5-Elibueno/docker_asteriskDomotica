@@ -1,0 +1,20 @@
+services:
+
+  db:
+    image: mysql:8.0
+    container_name: examen-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${DB_NAME}
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+          - examen_net
+
+networks:
+  examen_net:
+    external: true 
+
+volumes:
+  mysql_data:

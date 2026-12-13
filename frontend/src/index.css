@@ -1,0 +1,53 @@
+/* Título único y centrado */
+.dashboard-title {
+  text-align: center;
+  margin: 8px 0;
+  font-size: 22px; /* más pequeño */
+  font-weight: bold;
+  color: #222;
+}
+
+/* Contenedor principal */
+#root {
+  width: 100%;
+  max-width: 950px; /* más compacto */
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* Cards compactos */
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 6px; /* menos padding */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  font-size: 12px; /* texto más pequeño */
+}
+
+/* Grid: 4 columnas → 2 filas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* cuatro columnas */
+  grid-template-rows: repeat(2, auto);   /* dos filas */
+  gap: 6px; /* menos espacio */
+  padding: 6px;
+}
+
+/* Animación de la pluma */
+.pluma {
+  width: 12px;
+  height: 12px;
+  background: red;
+  border-radius: 50%;
+  animation: mover 0.8s infinite alternate;
+}
+
+@keyframes mover {
+  from { transform: translateX(0); }
+  to { transform: translateX(12px); }
+}
