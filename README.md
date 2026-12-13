@@ -1,16 +1,19 @@
-# Domótica Distribuida (Docker, Node.js, MySQL y Asterisk)
+# Examen AD - Domótica Distribuida (Docker, Node.js, MySQL y Asterisk)
 
-Aplicación distribuida de domótica con `db` (MySQL 8), `backend` (Node.js) y `asterisk` 
-(PJSIP) en contenedores Docker sobre Ubuntu (`192.168.18.21`), vista en el host y llamadas SIP/RTP en red local.
-# Estructura 
+Aplicación distribuida de domótica con `db` (MySQL 8), `backend` (Node.js) y `asterisk` (PJSIP) en contenedores Docker sobre Ubuntu (`192.168.18.21`), vista en el host y llamadas SIP/RTP en red local.
+
+## Estructura 
 examen-ad/
 ├── compose.yaml
 ├── .env.example
 ├── README.md
 ├── backend/      # código y Dockerfile
-├── db/           # script de creación del esquema
-├── asterisk/     # Dockerfile y archivos .conf
-└── frontend/     # vista que corre en el host
+├── db/           # script de creación del 
+esquema
+├── asterisk/     # Dockerfile y 
+archivos .conf
+└── frontend/     # vista que corre en el
+host
 
 ## 1. Configuración inicial (sin subir .env)
 
